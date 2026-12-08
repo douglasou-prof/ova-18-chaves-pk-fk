@@ -38,7 +38,7 @@ export const ovaConfig: OvaConfig = {
     "Compreender a integridade referencial.",
     "Modelar relacionamentos um-para-muitos.",
   ],
-  publico: 'Estudantes de 14 a 17 anos (Ensino Médio Técnico)',
+  publico: 'Estudantes dos cursos de informática',
   categoria: 'Produção Didático-Tecnológica / Objeto Virtual de Aprendizagem (OVA)',
   autor: {
     nome: "Douglas Barbosa Sousa",
